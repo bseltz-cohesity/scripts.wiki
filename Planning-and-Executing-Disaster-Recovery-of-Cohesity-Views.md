@@ -30,6 +30,7 @@ Set-DfsnFolderTarget -Path \\mydomain.net\shares\view1 -TargetPath \\cohesityclu
 
 # enable access to the DR site
 Set-DfsnFolderTarget -Path \\mydomain.net\shares\view1 -TargetPath \\cohesitycluster2.mydomain.net\view1 -State Online
+# end
 ```
 
 ## Using a DNS CNAME
@@ -48,6 +49,7 @@ $cname = Get-DnsServerResourceRecord -ZoneName mydomain.net -ComputerName mydoma
 $newcname = $cname.Clone()
 $newcname.RecordData.HostNameAlias = 'cohesitycluster2.mydomain.net.'
 $null = Set-DnsServerResourceRecord -NewInputObject $newcname -OldInputObject $cname -ZoneName mydomain.net -ComputerName mydomain.net -PassThru
+# end
 ```
 
 ## Kerberos Authentication
@@ -76,4 +78,5 @@ $computerAccount.ServicePrincipalNames
 cifs/cohesitynas.mydomain.net # this is the SPN for our CNAME
 HOST/cohesitycluster2.mydomain.net
 HOST/cohesitycluster2
+# end
 ```
