@@ -1,3 +1,3 @@
-# Welcome to the bseltz-cohesity/scripts Wiki
+# Welcome to the BSeltz Wiki
 
 
