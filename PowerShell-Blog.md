@@ -1,6 +1,6 @@
 # The BSeltz PowerShell Blog
 
-## What's New (2021-11-10)
+## What's New 2021.11.10
 
 Version 2021.11.10 of cohesity-api.ps1 (The Cohesity API PowerShell funciton library) has been published. We added functions to enable context switching: getContext and setContext.
 
@@ -34,7 +34,7 @@ PS ~/scripts/powershell> (api get cluster).name
 CLUSTER2
 ```
 
-## What's New (2021-10-14)
+## What's New 2021.10.14
 
 Version 2021.10.14 of cohesity-api.ps1 (The Cohesity API PowerShell funciton library) has been published. We added functions to store and import a password for a non-interactive user (who can't be prompted to store their own password): storePasswordForUser and importStoredPassword.
 
