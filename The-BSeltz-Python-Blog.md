@@ -1,4 +1,4 @@
-# The BSeltz Python Blog
+# Stay Up to Date
 
 The Cohesity API Python function library (pyhesity.py) is updated periodically. You can always find the latest version here: <https://github.com/bseltz-cohesity/scripts/tree/master/python>
 

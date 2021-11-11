@@ -2,9 +2,9 @@
 
 ## Blogs
 
-[The BSeltz PowerShell Blog](https://github.com/bseltz-cohesity/scripts/wiki/PowerShell-Blog)
+[The BSeltz PowerShell Blog](https://github.com/bseltz-cohesity/scripts/wiki/The-BSeltz-PowerShell-Blog)
 
-[The BSeltz Python Blog](https://github.com/bseltz-cohesity/scripts/wiki/Python-Blog)
+[The BSeltz Python Blog](https://github.com/bseltz-cohesity/scripts/wiki/The-BSeltz-Python-Blog)
 
 ## Other
 

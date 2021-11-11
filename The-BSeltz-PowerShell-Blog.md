@@ -1,4 +1,4 @@
-# The BSeltz PowerShell Blog
+# Stay Up to Date
 
 The Cohesity API PowerShell function library (cohesity-api.ps1) is updated periodically. You can always find the latest version here: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/cohesity-api>
 
