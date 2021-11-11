@@ -3,6 +3,7 @@
 ## Blogs
 
 [PowerShell Blog](https://github.com/bseltz-cohesity/scripts/wiki/PowerShell-Blog)
+
 [Python Blog](https://github.com/bseltz-cohesity/scripts/wiki/Python-Blog)
 
 ## Other
