@@ -2,8 +2,7 @@
 
 The Cohesity API PowerShell function library (cohesity-api.ps1) is updated periodically. You can always find the latest version here: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/cohesity-api>
 
-
-## What's New 2021.11.10
+## What's New in 2021.11.10
 
 Version 2021.11.10 of cohesity-api.ps1 has been published. We added functions to enable context switching: getContext and setContext. Also, since Cohesity is always expanding the list of services they offer, we added support for two new classes of API end-points: DMaaS (Backup as a Service) and Helios Reporting v2.
 
@@ -45,8 +44,7 @@ We can now write scripts to manage DMaaS. The first of example of this allows yo
 
 We can now write scripts to generate the new Helios v2 Reports. This first example of this allows you to generate the Storage Consumption per Object report: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosStoragePerObjectReport>
 
-
-## What's New 2021.10.14
+## What's New in 2021.10.14
 
 Version 2021.10.14 of cohesity-api.ps1 (The Cohesity API PowerShell funciton library) has been published. We added functions to store and import a password for a non-interactive user (who can't be prompted to store their own password): storePasswordForUser and importStoredPassword.
 
