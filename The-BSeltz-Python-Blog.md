@@ -4,7 +4,7 @@ The Cohesity API Python function library (pyhesity.py) is updated periodically. 
 
 ## What's New in 2021.11.10
 
-Version 2021.11.10 of pyhesity.py has been published. We added functions to enable context switching: `getContext` and `setContext`. Also, since Cohesity is always expanding the list of services they offer, we added support for a new class of API end-points: `DMaaS` (Backup as a Service).
+Version 2021.11.10 of pyhesity.py has been published. We added functions to enable context switching: getContext and setContext. Also, since Cohesity is always expanding the list of services we offer, we added support for a new class of API end-points: DMaaS (Backup as a Service).
 
 ### Context Switching
 
@@ -43,4 +43,4 @@ Connected!
 
 ### DMaaS Support
 
-We can now write scripts to manage `DMaaS`. The first of example of this allows you to protect a list of Microsoft 365 user mailboxes: <https://github.com/bseltz-cohesity/scripts/tree/master/python/protectDmaasM365Mailboxes>
+We can now write scripts to manage DMaaS. The first of example of this allows you to protect a list of Microsoft 365 user mailboxes: <https://github.com/bseltz-cohesity/scripts/tree/master/python/protectDmaasM365Mailboxes>
