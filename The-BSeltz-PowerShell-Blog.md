@@ -4,7 +4,7 @@ The Cohesity API PowerShell function library (cohesity-api.ps1) is updated perio
 
 ## Topics
 
-[Authentication Explained](https://github.com/bseltz-cohesity/scripts/wiki/Authentication-Explained)
+* [Authentication Explained](https://github.com/bseltz-cohesity/scripts/wiki/Authentication-Explained)
 
 ## What's New in 2021.11.10
 
