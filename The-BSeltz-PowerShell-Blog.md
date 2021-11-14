@@ -2,6 +2,10 @@
 
 The Cohesity API PowerShell function library (cohesity-api.ps1) is updated periodically. You can always find the latest version here: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/cohesity-api>
 
+## Topics
+
+[Authentication Explained](https://github.com/bseltz-cohesity/scripts/wiki/Authentication-Explained)
+
 ## What's New in 2021.11.10
 
 Version 2021.11.10 of cohesity-api.ps1 has been published. We added functions to enable context switching: getContext and setContext. Also, since Cohesity is always expanding the list of services we offer, we added support for two new classes of API end-points: DMaaS (Backup as a Service) and Helios Reporting v2.
