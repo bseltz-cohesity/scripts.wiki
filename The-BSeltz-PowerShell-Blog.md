@@ -6,9 +6,14 @@ The Cohesity API PowerShell function library (cohesity-api.ps1) is updated perio
 
 * [Authentication Explained](https://github.com/bseltz-cohesity/scripts/wiki/Authentication-Explained)
 
-## What's New in 2021.11.10
+## What's New in 2021.11.15
 
-Version 2021.11.10 of cohesity-api.ps1 has been published. We added functions to enable context switching: getContext and setContext. Also, since Cohesity is always expanding the list of services we offer, we added support for two new classes of API end-points: DMaaS (Backup as a Service) and Helios Reporting v2.
+Version 2021.11.15 of cohesity-api.ps1 has been published. New features include:
+
+* functions to enable context switching: getContext and setContext
+* Support for DMaaS
+* Support for Helios Reporting v2
+* Support for Helios On Prem
 
 ### Context Switching
 
@@ -47,6 +52,24 @@ We can now write scripts to manage DMaaS. The first of example of this allows yo
 ### Helios Reporting V2
 
 We can now write scripts to generate the new Helios v2 Reports. This first example of this allows you to generate the Storage Consumption per Object report: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosStoragePerObjectReport>
+
+### Connecting to Helios On Prem
+
+You can connect to Helios On Prem like so:
+
+```powershell
+PS ~/scripts/powershell> apiauth -vip myhelios.mydomain.net -username myusername@mydomain.net -helios
+Connected!
+PS ~/scripts/powershell> heliosClusters | ft
+
+       clusterId clusterIncarnationId name         connectedToCluster softwareVersion
+       --------- -------------------- ----         ------------------ ---------------
+8320511809561830        1632942845742 Cluster1                    True 6.6.0c_release-20210822_0d731348
+5809570586764528        1634059524255 Cluster2                    True 6.6.0c_release-20210822_0d731348
+3080339450414551        1599661444780 Cluster3                    True 6.6.0c_release-20210822_0d731348
+
+PS ~/scripts/powershell> heliosCluster Cluster1   
+```
 
 ## What's New in 2021.10.14
 

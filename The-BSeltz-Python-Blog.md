@@ -2,9 +2,16 @@
 
 The Cohesity API Python function library (pyhesity.py) is updated periodically. You can always find the latest version here: <https://github.com/bseltz-cohesity/scripts/tree/master/python>
 
-## What's New in 2021.11.10
+## What's New in 2021.11.15
 
-Version 2021.11.10 of pyhesity.py has been published. We added functions to enable context switching: getContext and setContext. Also, since Cohesity is always expanding the list of services we offer, we added support for a new class of API end-points: DMaaS (Backup as a Service).
+Version 2021.11.15 of pyhesity.py has been published. New features include:
+
+* functions to enable context switching: getContext and setContext
+* Support for DMaaS
+* Support for Helios Reporting V2
+* Support for Helios On Prem
+* dateToString function
+* usecsToDate formatting
 
 ### Context Switching
 
@@ -44,3 +51,49 @@ Connected!
 ### DMaaS Support
 
 We can now write scripts to manage DMaaS. The first of example of this allows you to protect a list of Microsoft 365 user mailboxes: <https://github.com/bseltz-cohesity/scripts/tree/master/python/protectDmaasM365Mailboxes>
+
+### Helios Reporting V2
+
+We can now write scripts to generate the new Helios v2 Reports. This first example of this allows you to generate the Helios v2 Failure Report: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosV2/python/heliosFailureReport>
+
+### Helios On Prem Support
+
+You can now connect to HElios On Prem like so:
+
+```python
+>>> from pyhesity import *
+>>> apiauth(vip='myhelios.mydomain.net',username='myusername@mydomain.net',helios=True)
+Connected!
+>>> heliosCluster('Cluster1')
+>>> jobs = api('get','protectionJobs')
+>>> print(jobs[0]['name'])
+My Protection Job1
+```
+
+### dateString function
+
+```python
+>>> from pyhesity import *
+>>> from datetime import datetime
+>>> now = datetime.now()
+>>> dateToString(now)
+'2021-11-15 10:57:45'
+>>> dateToString(now, f)
+fileDownload( finally:      for           from         
+filter(       float(        format(       frozenset(   
+>>> dateToString(now, fmt='%Y-%m-%d')
+'2021-11-15'
+```
+
+### usecsToDate formatting
+
+```python
+>>> from pyhesity import *
+>>> from datetime import datetime
+>>> now = datetime.now()
+>>> usecs = dateToUsecs(now)
+>>> usecsToDate(usecs)
+'2021-11-15 10:57:45'
+>>> usecsToDate(usecs, fmt='%Y-%m-%d')
+'2021-11-15'
+```
