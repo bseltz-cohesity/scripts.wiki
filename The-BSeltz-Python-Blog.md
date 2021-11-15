@@ -78,9 +78,6 @@ My Protection Job1
 >>> now = datetime.now()
 >>> dateToString(now)
 '2021-11-15 10:57:45'
->>> dateToString(now, f)
-fileDownload( finally:      for           from         
-filter(       float(        format(       frozenset(   
 >>> dateToString(now, fmt='%Y-%m-%d')
 '2021-11-15'
 ```
