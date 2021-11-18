@@ -40,7 +40,7 @@ api get /nexus/cluster/status
 
 ## V2 API Endpoints
 
-Root URL: <'https://MYCLUSTER/v2'>
+Root URL: <https://MYCLUSTER/v2>
 
 Example URL: <https://MYCLUSTER/v2/data-protect/protection-groups>
 
