@@ -66,7 +66,7 @@ api get -mcm clusters/connectionStatus
 
 Root URL: <https://helios.cohesity.com/v2/mcm>
 
-Example URL: <https://helios.cohesity.com/v2/mcm/cdata-protect/policies>
+Example URL: <https://helios.cohesity.com/v2/mcm/data-protect/policies>
 
 PowerShell Example:
 
