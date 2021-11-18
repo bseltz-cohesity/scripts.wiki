@@ -4,9 +4,9 @@ There are quite a few classes of API endpoints with various URL locations. Here'
 
 ## V1 Public API Endpoints
 
-Root URL: <https://MYCLUSTER/irisservices/api/v1/public>
+Root URL: <https://mycluster/irisservices/api/v1/public>
 
-Example URL: <https://MYCLUSTER/irisservices/api/v1/public/protectionJobs>
+Example URL: <https://mycluster/irisservices/api/v1/public/protectionJobs>
 
 PowerShell Example:
 
@@ -16,9 +16,9 @@ api get protectionJobs
 
 ## V1 Internal API Endpoints
 
-Root URL: <https://MYCLUSTER/irisservices/api/v1>
+Root URL: <https://mycluster/irisservices/api/v1>
 
-Example URL: <https://MYCLUSTER/irisservices/api/v1/backupsources>
+Example URL: <https://mycluster/irisservices/api/v1/backupsources>
 
 PowerShell Example:
 
@@ -28,9 +28,9 @@ api get /backupsources?envTypes=19
 
 ## Nexus API Endpoints
 
-Root URL: <https://MYCLUSTER/irisservices/api/v1/nexus>
+Root URL: <https://mycluster/irisservices/api/v1/nexus>
 
-Example URL: <https://MYCLUSTER/irisservices/api/nexus/cluster/status>
+Example URL: <https://mycluster/irisservices/api/nexus/cluster/status>
 
 PowerShell Example:
 
@@ -40,9 +40,9 @@ api get /nexus/cluster/status
 
 ## V2 API Endpoints
 
-Root URL: <https://MYCLUSTER/v2>
+Root URL: <https://mycluster/v2>
 
-Example URL: <https://MYCLUSTER/v2/data-protect/protection-groups>
+Example URL: <https://mycluster/v2/data-protect/protection-groups>
 
 PowerShell Example:
 
