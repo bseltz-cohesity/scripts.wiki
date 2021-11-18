@@ -1,8 +1,8 @@
-# Where Are All The API Endpoints?
+# Where Are All The Endpoints?
 
 There are quite a few classes of API endpoints with various URL locations. Here's the current list:
 
-## V1 Public API Endpoints
+## V1 Public Endpoints
 
 Root URL: <https://mycluster/irisservices/api/v1/public>
 
@@ -14,7 +14,7 @@ PowerShell Example:
 api get protectionJobs
 ```
 
-## V1 Internal API Endpoints
+## V1 Internal Endpoints
 
 Root URL: <https://mycluster/irisservices/api/v1>
 
@@ -26,7 +26,7 @@ PowerShell Example:
 api get /backupsources?envTypes=19
 ```
 
-## Nexus API Endpoints
+## Nexus Endpoints
 
 Root URL: <https://mycluster/irisservices/api/v1/nexus>
 
@@ -38,7 +38,7 @@ PowerShell Example:
 api get /nexus/cluster/status
 ```
 
-## V2 API Endpoints
+## V2 Endpoints
 
 Root URL: <https://mycluster/v2>
 
@@ -50,7 +50,7 @@ PowerShell Example:
 api get -v2 data-protect/protection-groups
 ```
 
-## Helios Multi-cluster Management API Endpoints
+## Helios Multi-cluster Management Endpoints
 
 Root URL: <https://helios.cohesity.com/mcm>
 
@@ -62,7 +62,7 @@ PowerShell Example:
 api get -mcm clusters/connectionStatus
 ```
 
-## Helios Multi-cluster Management V2 API Endpoints
+## Helios Multi-cluster Management V2 Endpoints
 
 Root URL: <https://helios.cohesity.com/v2/mcm>
 
@@ -74,7 +74,7 @@ PowerShell Example:
 api get -mcmv2 data-protect/policies
 ```
 
-## Helios Reporting V2 API Endpoints
+## Helios Reporting V2 Endpoints
 
 Root URL: <https://helios.cohesity.com/heliosreporting/api/v1/public>
 
