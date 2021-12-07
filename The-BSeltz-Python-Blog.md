@@ -2,6 +2,27 @@
 
 The Cohesity API Python function library (pyhesity.py) is updated periodically. You can always find the latest version here: <https://github.com/bseltz-cohesity/scripts/tree/master/python>
 
+## What's New in 2021.12.07
+
+Version 2021.12.07 has been released. Support for multifactor authentication has been added.
+
+### Using Totp MFA
+
+```bash
+>>> from pyhesity import *
+>>> apiauth(vip='ve4', username='seltzerb', mfaCode='544864')
+Connected!
+```
+
+### Using Email MFA
+
+```bash
+>>> from pyhesity import *
+>>> apiauth(vip='ve4',username='seltzerb',emailMfaCode=True)
+Enter emailed MFA code: 
+Connected!
+```
+
 ## What's New in 2021.11.15
 
 Version 2021.11.15 of pyhesity.py has been published. New features include:
