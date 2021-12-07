@@ -6,6 +6,25 @@ The Cohesity API PowerShell function library (cohesity-api.ps1) is updated perio
 
 * [Authentication Explained](https://github.com/bseltz-cohesity/scripts/wiki/Authentication-Explained)
 
+## What's New in 2021.12.07
+
+Version 2021.12.07 of cohesity-api has been published. Support for multifactor authentication has been added.
+
+### Using Totp MFA
+
+```powershell
+PS ~/scripts/powershell> apiauth -vip ve4 -username seltzerb -mfaCode 057476
+Connected!
+```
+
+### Using Email MFA
+
+```powershell
+PS ~/scripts/powershell> apiauth -vip ve4 -username seltzerb -emailMfaCode  
+Enter emailed MFA code: 433192
+Connected!
+```
+
 ## What's New in 2021.11.15
 
 Version 2021.11.15 of cohesity-api.ps1 has been published. New features include:

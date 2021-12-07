@@ -211,3 +211,22 @@ PS ~/scripts/powershell> setContext $cluster2Context
 PS ~/scripts/powershell> (api get cluster).name
 CLUSTER2
 ```
+
+## Multifactor Authentication (MFA)
+
+As of 2021-12-07 MFA is supported
+
+### Using Totp MFA
+
+```powershell
+PS ~/scripts/powershell> apiauth -vip ve4 -username seltzerb -mfaCode 057476
+Connected!
+```
+
+### Using Email MFA
+
+```powershell
+PS ~/scripts/powershell> apiauth -vip ve4 -username seltzerb -emailMfaCode  
+Enter emailed MFA code: 433192
+Connected!
+```
