@@ -9,7 +9,7 @@ Protect a list of views: <https://github.com/bseltz-cohesity/scripts/tree/master
 
 As of this writing, not all view configuration settings are captured during replication. To automate the failover process, we can implement a script to periodically capture the view settings and store them in JSON files at the DR site, and apply them as we failover the views to the DR site. The following scripts are available for this:
 
-ViewDR Scripts: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/viewDR>
+ViewDR Scripts: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/viewDR651>
 
 Also included in those scripts is a script to clone the views at the DR site at time of failover.
 
