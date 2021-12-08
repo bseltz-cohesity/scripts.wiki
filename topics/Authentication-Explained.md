@@ -219,14 +219,14 @@ As of 2021-12-07 MFA is supported
 ### Using Totp MFA
 
 ```powershell
-PS ~/scripts/powershell> apiauth -vip ve4 -username seltzerb -mfaCode 057476
+PS ~/scripts/powershell> apiauth -vip mycluster -username myuser -mfaCode 057476
 Connected!
 ```
 
 ### Using Email MFA
 
 ```powershell
-PS ~/scripts/powershell> apiauth -vip ve4 -username seltzerb -emailMfaCode  
+PS ~/scripts/powershell> apiauth -vip mycluster -username myuser -emailMfaCode  
 Enter emailed MFA code: 433192
 Connected!
 ```

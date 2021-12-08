@@ -10,7 +10,7 @@ Version 2021.12.07 has been released. Support for multifactor authentication has
 
 ```bash
 >>> from pyhesity import *
->>> apiauth(vip='ve4', username='seltzerb', mfaCode='544864')
+>>> apiauth(vip='mycluster', username='myuser', mfaCode='544864')
 Connected!
 ```
 
@@ -18,7 +18,7 @@ Connected!
 
 ```bash
 >>> from pyhesity import *
->>> apiauth(vip='ve4',username='seltzerb',emailMfaCode=True)
+>>> apiauth(vip='mycluster',username='myuser',emailMfaCode=True)
 Enter emailed MFA code: 
 Connected!
 ```

@@ -13,14 +13,14 @@ Version 2021.12.07 of cohesity-api has been published. Support for multifactor a
 ### Using Totp MFA
 
 ```powershell
-PS ~/scripts/powershell> apiauth -vip ve4 -username seltzerb -mfaCode 057476
+PS ~/scripts/powershell> apiauth -vip mycluster -username myuser -mfaCode 057476
 Connected!
 ```
 
 ### Using Email MFA
 
 ```powershell
-PS ~/scripts/powershell> apiauth -vip ve4 -username seltzerb -emailMfaCode  
+PS ~/scripts/powershell> apiauth -vip mycluster -username myuser -emailMfaCode  
 Enter emailed MFA code: 433192
 Connected!
 ```
