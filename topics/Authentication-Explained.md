@@ -5,7 +5,7 @@
 The functions in cohesity-api.ps1 the function library are made available in your current PowerShell session or script, by "dot sourcing" the cohesity-api.ps1 file, like:
 
 ```powershell
-. .\cohesiy-api.ps1
+. .\cohesity-api.ps1
 ```
 
 Or in a script, to ensure that works when running the script ouside the folder where the script exists, I often do this:
@@ -60,7 +60,7 @@ If your password has changed, an attempt to authenticate will fail, and you will
 apiauth -vip mycluster -username myusername -domain mydomain.net -updatePassword
 ```
 
-### Password Store and Import
+## Password Store and Import
 
 Normally, when you want scripts to run unattended, you need to store the API password (or API key) in encrypted storage, and to do that, you log with the Windows (or Linux or Mac) account and simply run a script. You will be prompted for your API password and the password will be stored. Subsequent script runs will silently retrieve the password.
 
@@ -78,6 +78,16 @@ Password stored. Use key 45355232094434 to unlock
 PS ~/scripts/powershell> importStoredPassword -vip mycluster -username thatuser -domain mydomain.net -key 45355232094434  
 Password imported successfully
 ```
+
+## Using a Shared Password File
+
+In some cases it can be challenging to store the API password for a service account to use, in which case it might be easier (albeit less secure) to store the API password in a file. You can store the password in a file, in the same folder as the script(s) that you want to run, like so:
+
+```powershell
+storePasswordInFile -vip mycluster -username myusername -domain mydomain.net
+```
+
+The password will be stored (obfuscated) in a file in the current folder.
 
 ## About the VIP
 
