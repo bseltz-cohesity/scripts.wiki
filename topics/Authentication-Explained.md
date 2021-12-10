@@ -52,6 +52,33 @@ The password will be stored in one of the following locations:
 
 There's also an option to store passwords in a shared password file in the directory with the scripts. This can be useful when you need to store a password for a non-interactive user (e.g. service account). The passwords in the shared file are obfuscated but pretty easy to crack so it's less secure than user-unique password storage. There is a more secure way to store a password for a non-interactive user that will be covered later.
 
+## Updating a stored password or API key
+
+If your password has changed, an attempt to authenticate will fail, and you will be prompted to reenter your password, but you can also preemptively update the password, using the updatePassword switch:
+
+```powershell
+apiauth -vip mycluster -username myusername -domain mydomain.net -updatePassword
+```
+
+### Password Store and Import
+
+Normally, when you want scripts to run unattended, you need to store the API password (or API key) in encrypted storage, and to do that, you log with the Windows (or Linux or Mac) account and simply run a script. You will be prompted for your API password and the password will be stored. Subsequent script runs will silently retrieve the password.
+
+However, you may be running scripts via the Windows Task Scheduler or as part of a SQL Agent job, using a functional service account that does not have the right to logon interactively. In this case, you need to help the user get the password stored. This can be done by having an interactive user store the password using `storePasswordForUser`, and then the non interactive user can run `importStoredPassword` to retrieve and store the password. Like so:
+
+```powershell
+# interactive user stores the password
+PS ~/scripts/powershell> storePasswordForUser -vip mycluster -username thatuser -domain mydomain.net
+Enter password for thatuser at mycluster: ********
+Confirm password for thatuser at mycluster: ********
+
+Password stored. Use key 45355232094434 to unlock
+
+# non-interactive user retrieves the password
+PS ~/scripts/powershell> importStoredPassword -vip mycluster -username thatuser -domain mydomain.net -key 45355232094434  
+Password imported successfully
+```
+
 ## About the VIP
 
 The VIP can be any of the following:
@@ -150,14 +177,6 @@ or better yet, for clarity of password storage:
 
 ```powershell
 apiauth -vip mycluster -username myusername -domain mydomain.net -useApiKey
-```
-
-## Updating a stored password or API key
-
-If your password has changed, an attempt to authenticate will fail, and you will be prompted to reenter your password, but you can also preemptively update the password, using the updatePassword switch:
-
-```powershell
-apiauth -vip mycluster -username myusername -domain mydomain.net -updatePassword
 ```
 
 ## On Organizations (Tenants)
