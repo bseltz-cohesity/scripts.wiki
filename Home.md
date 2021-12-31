@@ -9,3 +9,5 @@
 * [Where are all the API Endpoints?](https://github.com/bseltz-cohesity/scripts/wiki/Where-Are-The-API-Endpoints)
 
 * [Planning and Executing Disaster Recovery of Cohesity Views](https://github.com/bseltz-cohesity/scripts/wiki/Planning-and-Executing-Disaster-Recovery-of-Cohesity-Views)
+
+* [Which Script Do I Use?](https://github.com/bseltz-cohesity/scripts/wiki/Which-Script-to-Use)
