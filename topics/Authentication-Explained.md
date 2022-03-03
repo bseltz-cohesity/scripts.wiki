@@ -243,7 +243,7 @@ CLUSTER2
 
 ## Multifactor Authentication (MFA)
 
-As of 2021-12-07 MFA is supported
+As of 2021-12-07 MFA is supported. Note that MFA applies to local Cohsity accounts. For Active Directory and SSO accounts, MFA is provided by those services. Also note that to run scripts unattended using an MFA protected account, API Key authentication can be used, because it is not subject to MFA.
 
 ### Using Totp MFA
 
