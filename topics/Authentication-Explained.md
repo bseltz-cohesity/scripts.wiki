@@ -66,6 +66,8 @@ Normally, when you want scripts to run unattended, you need to store the API pas
 
 However, you may be running scripts via the Windows Task Scheduler or as part of a SQL Agent job, using a functional service account that does not have the right to logon interactively. In this case, you need to help the user get the password stored. This can be done by having an interactive user store the password using `storePasswordForUser`, and then the non interactive user can run `importStoredPassword` to retrieve and store the password. Like so:
 
+Note: the below examples use the internal function names in cohesity-api.ps1, which assumes that you sourced cohesity-api.ps1 as mentioned above. There is also a script for this, here: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/storeAndImportPassword>
+
 ```powershell
 # interactive user stores the password
 PS ~/scripts/powershell> storePasswordForUser -vip mycluster -username thatuser -domain mydomain.net
