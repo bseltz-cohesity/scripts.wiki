@@ -1,4 +1,4 @@
-# Authentication Explained
+# Authentication Functions Explained
 
 ## Loading cohesity-api.ps1
 
