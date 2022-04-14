@@ -33,7 +33,7 @@ Remote Desktop into the SQL Server using an alternative admin account and open P
 
 <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/storeAndImportPassword>
 
-To store a password:
+To store a password or API Key:
 
 ```powershell
 ./storeAndImportPassword.ps1 -vip mycluster `
@@ -51,6 +51,17 @@ To import a password:
                              -domain mydomain.net `
                              -import `
                              -key somekey
+```
+
+To import an API Key:
+
+```powershell
+./storeAndImportPassword.ps1 -vip mycluster `
+                             -username myusername `
+                             -domain mydomain.net `
+                             -import `
+                             -key somekey `
+                             -useApiKey
 ```
 
 Use the key generated in step 1. This will decrypt the password and import it into user password storage.
