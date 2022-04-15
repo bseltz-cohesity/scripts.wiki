@@ -69,7 +69,7 @@ However, you may be running scripts via the Windows Task Scheduler or as part of
 Note: the below examples use the internal function names in cohesity-api.ps1, which assumes that you sourced cohesity-api.ps1 as mentioned above. There is also a script for this, here: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/storeAndImportPassword>
 
 ```powershell
-# interactive user stores the password
+# interactive user stores the password (or API Key)
 PS ~/scripts/powershell> storePasswordForUser -vip mycluster -username thatuser -domain mydomain.net
 Enter password for thatuser at mycluster: ********
 Confirm password for thatuser at mycluster: ********
@@ -78,6 +78,10 @@ Password stored. Use key 45355232094434 to unlock
 
 # non-interactive user retrieves the password
 PS ~/scripts/powershell> importStoredPassword -vip mycluster -username thatuser -domain mydomain.net -key 45355232094434  
+Password imported successfully
+
+# or, non-interactive user retrieves the API Key
+PS ~/scripts/powershell> importStoredPassword -vip mycluster -username thatuser -domain mydomain.net -key 45355232094434 -useApiKey
 Password imported successfully
 ```
 
