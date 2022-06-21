@@ -26,11 +26,18 @@ function apiauth($vip='helios.cohesity.com',
                  $password = $null,
                  $tenant = $null,
                  $regionid = $null,
+                 $mfaType = 'Totp',
+                 [string] $mfaCode = $null,
+                 [switch] $emailMfaCode,
+                 [switch] $helios,
                  [switch] $quiet, 
                  [switch] $noprompt, 
                  [switch] $updatePassword, 
                  [switch] $useApiKey,
-                 [switch] $v2)
+                 [switch] $v2,
+                 [boolean] $apiKeyAuthentication = $false,
+                 [boolean] $heliosAuthentication = $false,
+                 [boolean] $sendMfaCode = $false)
 ```
 
 As you can see, thee are a lot of options, but in its most basic form, you provide the vip, username and domain:
@@ -175,7 +182,7 @@ apiauth -username myuser@mydomain.net
 
 Note that the username doesn't really matter for authentication to work (it could be completely bogus), but what's important is that the API key will be stored as helios.cohesity.com/myuser@mydomain.net/local
 
-## Selecting a Helios Connected Cluster to Operate on
+## Selecting a Helios Connected Cluster to Work With
 
 After being successfully authenticated to Helios, you can select a cluster to operate on. To see the list of Helios connected clusters, type:
 
