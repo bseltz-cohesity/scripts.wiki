@@ -159,7 +159,7 @@ Immediately copy the API key (you only have one chance to copy the key. Once you
 
 The apiauth function treats the API key like a password, and stores it in secure password storage. Although authentication with an API key requires no username or domain, the apiauth function uses these to store and retrieve the password, so we can still use a username and domain to store API keys for multiple Helios accounts.
 
-That said, the <helios.cohesity.com> is the default VIP, and 'helios' is the default username. So to authenticate to Helios, you can simply type:
+That said, <helios.cohesity.com> is the default VIP, and 'helios' is the default username. So to authenticate to Helios, you can simply type:
 
 ```powershell
 apiauth
@@ -174,6 +174,24 @@ apiauth -username myuser@mydomain.net
 ```
 
 Note that the username doesn't really matter for authentication to work (it could be completely bogus), but what's important is that the API key will be stored as helios.cohesity.com/myuser@mydomain.net/local
+
+## Selecting a Helios Connected Cluster to Operate on
+
+After being successfully authenticated to Helios, you can select a cluster to operate on. To see the list of Helios connected clusters, type:
+
+```powershell
+heliosClusters
+```
+
+And to connect to a specific cluster:
+
+```powershell
+heliosCluster myClusterName
+```
+
+then you can perform API calls to that cluster as usual.
+
+***Note***: Not all scripts have been updated to connect through Helios, but it's easy to do. Please see the script <https://github.com/bseltz-cohesity/scripts/blob/master/reports/powershell/backupSummaryReport/backupSummaryReport.ps1> to see an example that uses a wide range of authentication options.
 
 ## Using API Keys for Clusters and Helios On Prem
 
