@@ -296,3 +296,47 @@ PS ~/scripts/powershell> apiauth -vip mycluster -username myuser -emailMfaCode
 Enter emailed MFA code: 433192
 Connected!
 ```
+
+### Putting it All Together
+
+Many existing scripts have not yet been updated to support all of the above options, but it's pretty straightforward to update any script to support a wide array of authentication options. The basic prototype is:
+
+```powershell
+### process commandline arguments
+[CmdletBinding()]
+param (
+   [Parameter()][string]$vip = 'helios.cohesity.com',
+   [Parameter()][string]$username = 'helios',
+   [Parameter()][string]$domain = 'local',
+   [Parameter()][switch]$useApiKey,
+   [Parameter()][string]$password = $null,
+   [Parameter()][switch]$mcm,
+   [Parameter()][string]$mfaCode = $null,
+   [Parameter()][switch]$emailMfaCode,
+   [Parameter()][string]$clusterName = $null
+)
+
+### source the cohesity-api helper code
+. $(Join-Path -Path $PSScriptRoot -ChildPath cohesity-api.ps1)
+
+### authenticate
+apiauth -vip $vip -username $username -domain $domain -apiKeyAuthentication $useApiKey -mfaCode $mfaCode -sendMfaCode $emailMfaCode -heliosAuthentication $mcm -regionid $region
+
+### select helios/mcm managed cluster
+if($USING_HELIOS){
+    if($clusterName){
+        $thisCluster = heliosCluster $clusterName
+    }else{
+        write-host "Please provide -clusterName when connecting through helios" -ForegroundColor Yellow
+        exit 1
+    }
+}
+
+if(!$cohesity_api.authorized){
+    Write-Host "Not authenticated"
+    exit
+}
+
+# do some stuff with the connected cluster
+# $jobs = api get protectionJobs
+```
