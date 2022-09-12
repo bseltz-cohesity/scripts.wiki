@@ -37,8 +37,55 @@ function apiauth($vip='helios.cohesity.com',
                  [switch] $v2,
                  [boolean] $apiKeyAuthentication = $false,
                  [boolean] $heliosAuthentication = $false,
-                 [boolean] $sendMfaCode = $false)
+                 [boolean] $sendMfaCode = $false,
+                 [boolean] $noPromptForPassword = $false)
 ```
+
+## Comprehensive Authentication
+
+The following code covers all authentication scenarios including HElios/MCM, DMaaS, Multi-Tenancy API Keys, MFA, etc.
+
+```powershell
+# process commandline arguments
+[CmdletBinding()]
+param (
+    [Parameter()][string]$vip='helios.cohesity.com',
+    [Parameter()][string]$username = 'helios',
+    [Parameter()][string]$domain = 'local',
+    [Parameter()][string]$tenant,
+    [Parameter()][switch]$useApiKey,
+    [Parameter()][string]$password,
+    [Parameter()][switch]$noPrompt,
+    [Parameter()][switch]$mcm,
+    [Parameter()][string]$mfaCode,
+    [Parameter()][switch]$emailMfaCode,
+    [Parameter()][string]$clusterName,
+    [Parameter()][string]$region
+)
+
+# source the cohesity-api helper code
+. $(Join-Path -Path $PSScriptRoot -ChildPath cohesity-api.ps1)
+
+# authenticate
+apiauth -vip $vip -username $username -domain $domain -passwd $password -apiKeyAuthentication $useApiKey -mfaCode $mfaCode -sendMfaCode $emailMfaCode -heliosAuthentication $mcm -regionid $region -tenant $tenant -noPromptForPassword $noPrompt
+
+# select helios/mcm managed cluster
+if($USING_HELIOS -and !$region){
+    if($clusterName){
+        $thisCluster = heliosCluster $clusterName
+    }else{
+        write-host "Please provide -clusterName when connecting through helios" -ForegroundColor Yellow
+        exit 1
+    }
+}
+
+if(!$cohesity_api.authorized){
+    Write-Host "Not authenticated"
+    exit 1
+}
+```
+
+## Basics
 
 As you can see, thee are a lot of options, but in its most basic form, you provide the vip, username and domain:
 
@@ -48,9 +95,7 @@ apiauth -vip mycluster -username myusername -domain mydomain.net
 
 ## What about the password
 
-You will notice that we did not provide a password. Don't be tempted to use the `-password` parameter, it is only there for some edge cases where using a stored password is not desired. The recommendation is to omit the password and be prompted for it.
-
-If this is the first time you are authentication with that particular vip/username/domain combination, you will be prompted for your password, and the password will be stored in secure password storage for later use. The next time you use the same combination, the stored password will be silently retrieved and used, so that scripts can be run unattended without providing a password in clear text.
+You will notice that we did not provide a password. apiauth will use a stored password by default, so that you don't have to pass the password at the command line in clear text. If this is the first time you are authenticating with that particular vip/username/domain combination, you will be prompted for your password, and the password will be stored in secure password storage for later use. The next time you use the same combination, the stored password will be silently retrieved and used, so that scripts can be run unattended without providing a password in clear text.
 
 The password will be stored in one of the following locations:
 
@@ -64,12 +109,20 @@ There's also an option to store passwords in a shared password file in the direc
 If your password has changed, an attempt to authenticate will fail, and you will be prompted to reenter your password, but you can also preemptively update the password, using the updatePassword switch:
 
 ```powershell
+. .\cohesity-api.ps1
 apiauth -vip mycluster -username myusername -domain mydomain.net -updatePassword
+```
+
+or if desired, you can simply use the -password parameter:
+
+```powershell
+. .\cohesity-api.ps1
+apiauth -vip mycluster -username myusername -domain mydomain.net -password MyPassW0rd
 ```
 
 ## Password Store and Import
 
-Normally, when you want scripts to run unattended, you need to store the API password (or API key) in encrypted storage, and to do that, you log with the Windows (or Linux or Mac) account and simply run a script. You will be prompted for your API password and the password will be stored. Subsequent script runs will silently retrieve the password.
+Normally, when you want scripts to run unattended, you need to store the password (or API key) in encrypted storage, and to do that, you log with the Windows (or Linux or Mac) account and simply run a script. You will be prompted for your API password and the password will be stored. Subsequent script runs will silently retrieve the password.
 
 However, you may be running scripts via the Windows Task Scheduler or as part of a SQL Agent job, using a functional service account that does not have the right to logon interactively. In this case, you need to help the user get the password stored. This can be done by having an interactive user store the password using `storePasswordForUser`, and then the non interactive user can run `importStoredPassword` to retrieve and store the password. Like so:
 
