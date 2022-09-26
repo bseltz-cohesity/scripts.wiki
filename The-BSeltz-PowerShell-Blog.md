@@ -8,8 +8,6 @@ The Cohesity API PowerShell function library (cohesity-api.ps1) is updated perio
 
 ## What's New in 2022.09.11
 
-Version 2022.09.11 has been published.
-
 * API log was updated to rotate at 1MB and include call stack info.
 * apiauth: password can be updated or stored by simply using the -password parameter
 * apiauth: boolean versions of various parameters were added to simplify varied scenarios. Comprehensive authentication that covers all scenarios including HElios/MCM, DMaaS, Multi-Tenancy API Keys, MFA, etc. can be accomplished like so:

@@ -2,6 +2,13 @@
 
 The Cohesity API Python function library (pyhesity.py) is updated periodically. You can always find the latest version here: <https://github.com/bseltz-cohesity/scripts/tree/master/python>
 
+## What's new in 2022.09.21
+
+* API log was updated to rotate at 1MB and include call stack info.
+* apiauth: password can be updated or stored by simply using the -password parameter
+* Support for V2 Session authentication
+* Improved failure mode detection/logging
+
 ## What's New in 2021.12.07
 
 Version 2021.12.07 has been released. Support for multifactor authentication has been added.
