@@ -2,7 +2,7 @@
 
 There are some special considerations when protecting O365 objects on a large scale. Many customers have thousands of user mailbox, Onedrive, Public Folder, Sharepoint, Team objects, etc. When creating protection groups for these objects, the number of objects protected by each group should be limited to 5000.
 
-If you have more than 5000 of a specific object type (mailboxes for example), you should create multiple protection groups, each containing up to 5000 mailboxes, with the last protection group set to autoprotect and excliuding the mailboxes protected by the other groups.
+If you have more than 5000 of a specific object type (mailboxes for example), you should create multiple protection groups, each containing up to 5000 mailboxes, with the last protection group set to autoprotect and excluding the mailboxes protected by the other groups.
 
 This can be done using the protectO365 scripts for:
 
