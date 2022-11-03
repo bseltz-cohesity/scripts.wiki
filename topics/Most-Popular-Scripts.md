@@ -45,8 +45,8 @@ These scripts are popular when transitioning backups en masse onto Cohesity
 * [Register Phyisical Protection Source (Python)](https://github.com/bseltz-cohesity/scripts/tree/master/python/registerPhysical) This script registers a physical protection source
 * [Register Generic NAS Sources (PowerShell)](https://github.com/bseltz-cohesity/scripts/tree/master/powershell/registerGenericNasList) This script registers a list of generic NAS mount points
 * [Register Generic NAS Sources (Python)](https://github.com/bseltz-cohesity/scripts/tree/master/python/registerGenericNas) This script registers a list of generic NAS mount points
-* [Protect Windows Servers (PowerShell)](https://github.com/bseltz-cohesity/scripts/tree/master/powershell/protectWindows) This script adds Windows servers to a file-based physical protection group
-* [Protect Linux Servers (Python)](https://github.com/bseltz-cohesity/scripts/tree/master/python/protectLinux) This script adds non-Windows servers to a file-based physical protection group
+* [Protect Windows Servers (PowerShell)](https://github.com/bseltz-cohesity/scripts/tree/master/powershell/protectWindows) This script adds Windows servers to a file-based protection group
+* [Protect Linux Servers (Python)](https://github.com/bseltz-cohesity/scripts/tree/master/python/protectLinux) This script adds non-Windows servers to a file-based protection group
 
 ## Capacity Management Tools
 
