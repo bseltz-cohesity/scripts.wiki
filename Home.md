@@ -15,3 +15,5 @@
 * [Which Script Do I Use?](https://github.com/bseltz-cohesity/scripts/wiki/Which-Script-to-Use)
 
 * [Protecting O365 Objects](https://github.com/bseltz-cohesity/scripts/wiki/Protecting-O365-Objects)
+
+* [Most Popular Scripts](https://github.com/bseltz-cohesity/scripts/wiki/Most-Popular-Scripts)
