@@ -4,18 +4,16 @@
 
 ## Universal Helios Reporting Scripts
 
-What used to be individual scripts for each available Helios report is now just one script that can get any of the reports. Plus, as reports are added or updated, the script will automatically support the changes.
+What used to be many individual scripts for each available Helios report is now just one script that can get any of the reports. Plus, as reports are added or updated, the script will automatically support the changes.
 
 For PowerShell: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosV2/powershell/heliosReport>
 For Python: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosV2/python/heliosReport>
 
 ## Grafana Dashboard Examples
 
-Several example Grafana dashboards have been published that demonstrate how to get various performance and backup metrics: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/grafana>
+Several example Grafana dashboards have been published that demonstrate how to get various performance and data protection metrics: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/grafana>
 
 ## Recovery Scripts for Nutanix Acropolis (AHV)
-
-Recovery scripts for AHV VMs...
 
 Throttled version for mass recovery: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/recoverAHVVMs-throttled>
 Standard version for one to several VMs: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/recoverAHVVMs>
