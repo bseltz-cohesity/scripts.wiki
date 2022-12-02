@@ -2,12 +2,21 @@
 
 ## What's New
 
+## Universal Groot Reporting Scripts
+
+These scripts take a `.sql` query file and output a spreadsheet of results.
+
+* For PowerShell: <https://github.com/bseltz-cohesity/scripts/tree/master/groot/powershell/grootQuery>
+* For Python: <https://github.com/bseltz-cohesity/scripts/tree/master/groot/python/grootQuery>
+
+You can find example queries here: <https://github.com/bseltz-cohesity/scripts/tree/master/groot/queries>
+
 ## Universal Helios Reporting Scripts
 
 What used to be many individual scripts for each available Helios report is now just one script that can get any of the reports. Plus, as reports are added or updated, the script will automatically support the changes.
 
-For PowerShell: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosV2/powershell/heliosReport>
-For Python: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosV2/python/heliosReport>
+* For PowerShell: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosV2/powershell/heliosReport>
+* For Python: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosV2/python/heliosReport>
 
 ## Grafana Dashboard Examples
 
