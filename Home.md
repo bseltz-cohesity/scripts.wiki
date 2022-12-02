@@ -24,8 +24,8 @@ Several example Grafana dashboards have been published that demonstrate how to g
 
 ## Recovery Scripts for Nutanix Acropolis (AHV)
 
-Throttled version for mass recovery: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/recoverAHVVMs-throttled>
-Standard version for one to several VMs: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/recoverAHVVMs>
+* Throttled version for mass recovery: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/recoverAHVVMs-throttled>
+* Standard version for one to several VMs: <https://github.com/bseltz-cohesity/scripts/tree/master/powershell/recoverAHVVMs>
 
 ## Other Topics
 
