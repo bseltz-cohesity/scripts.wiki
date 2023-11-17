@@ -2,7 +2,7 @@
 
 ## 6.8.1 Upgrades
 
-There have been a few questions about recent Cohesity versions and their impact on scripts. Here's some helpful information on frequently reported issues: <https://github.com/bseltz-cohesity/scripts/wiki/681-UpgradeImpacts>
+There have been a few questions about recent Cohesity versions and their impact on scripts. Here's some helpful information on frequently reported issues: <https://github.com/bseltz-cohesity/scripts/wiki/681-Upgrade-Impacts>
 
 ## Universal Groot Reporting Scripts
 
