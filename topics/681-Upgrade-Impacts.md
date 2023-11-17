@@ -4,7 +4,7 @@
 
 In 6.8.1 it has become mandatory to enable multi-factor authentication (MFA) for Active Directory users added to Cohesity. This is to guard against hacked AD accounts being used in a cyber attack. When authenticating through the Cohesity REST API, if MFA is enabled, the MFA OTP code must be sent with the authentication request, or authentication will fail.
 
-In the current release of the script libraries (cohesity-api.ps1 and pyhesity.py), if the required MFA code is omitted, an error will be reported: "Authentication failed: MFA Code Required". In older versions, a less helpful error message was reported: "Please specify the mandatory parameters". In this case, you must use the -mfaCode paramter of the script, for example:
+In the current release of the script libraries (cohesity-api.ps1 and pyhesity.py), if the required MFA code is omitted, an error will be reported: `"Authentication failed: MFA Code Required"`. In older versions, a less helpful error message was reported: `"Please specify the mandatory parameters"`. In this case, you must use the -mfaCode paramter of the script, for example:
 
 ```powershell
 .\backupNow.ps1 -vip mycluster -username myuser -jobName myjob -mfaCode 123456
