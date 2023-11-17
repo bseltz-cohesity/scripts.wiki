@@ -38,9 +38,7 @@ Now that the API Key management page is visible, to create yourself an API key:
 4. Enter an arbitrary name
 5. Click Add
 
-You will have one chance to copy or download the new API key (it will not be visible again once you navigate away from the page).
-
-Once you have created your API key, you can use the -useApiKey parameter of the script to make use of API key authentication. For example:
+You will have one chance to copy or download the new API key (it will not be visible again once you navigate away from the page). Once you have created your API key, you can use the -useApiKey parameter of the script to make use of API key authentication. For example:
 
 ```powershell
 .\backupNow.ps1 -vip mycluster -username myuser -jobName myjob -useApiKey
