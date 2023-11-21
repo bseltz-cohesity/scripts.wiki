@@ -21,8 +21,8 @@ You can find example queries here: <https://github.com/bseltz-cohesity/scripts/t
 
 What used to be many individual scripts for each available Helios report is now just one script that can get any of the reports. Plus, as reports are added or updated, the script will automatically support the changes.
 
-* For PowerShell: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosV2/powershell/heliosReport>
-* For Python: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/heliosV2/python/heliosReport>
+* For PowerShell: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/helios-reporting/powershell/heliosCSVReport>
+* For Python: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/helios-reporting/python/heliosReport>
 
 ## Grafana Dashboard Examples
 
