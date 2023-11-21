@@ -12,10 +12,10 @@ There have been a few questions about recent Cohesity versions and their impact 
 
 These scripts take a `.sql` query file and output a spreadsheet of results.
 
-* For PowerShell: <https://github.com/bseltz-cohesity/scripts/tree/master/groot/powershell/grootQuery>
-* For Python: <https://github.com/bseltz-cohesity/scripts/tree/master/groot/python/grootQuery>
+* For PowerShell: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/groot/powershell/grootQuery>
+* For Python: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/groot/python/grootQuery>
 
-You can find example queries here: <https://github.com/bseltz-cohesity/scripts/tree/master/groot/queries>
+You can find example queries here: <https://github.com/bseltz-cohesity/scripts/tree/master/reports/groot/queries>
 
 ## Universal Helios Reporting Scripts
 
