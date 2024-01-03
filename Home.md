@@ -4,6 +4,8 @@
 
 Enabling multi-factor authentication (MFA) is strongly recommended. Here's a quick doc on how to use scripts when MFA is enabled: <https://github.com/bseltz-cohesity/scripts/wiki/MFA-vs-API-Keys>
 
+API Key Authentication <https://github.com/bseltz-cohesity/scripts/wiki/API-Key-Authentication>
+
 ## 6.8.1 Upgrades
 
 There have been a few questions about recent Cohesity versions and their impact on scripts. Here's some helpful information on frequently reported issues: <https://github.com/bseltz-cohesity/scripts/wiki/681-Upgrade-Impacts>
