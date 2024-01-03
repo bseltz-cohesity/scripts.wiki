@@ -1,3 +1,5 @@
+# How to Enable and Use API Keys for Authentication
+
 Scripts don't support SSO authentication. Although MFA is supported with scripts, since the MFA code changes frequently, it can not be used for scheduled/unattended script execution. We can avoid these problems by using API Key authentication.
 
 ## Make the API Keys Page Visible in the Cohesity UI (Temporary)
