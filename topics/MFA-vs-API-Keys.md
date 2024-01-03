@@ -55,7 +55,7 @@ You will have one chance to copy or download the new API key (it will not be vis
 # end example
 ```
 
-When prompted for a password (or specifying the password on the command line), enter the API key instead of a password. Or, you can provide the API key via the command line using the -pwd parameter:
+When prompted for a password, enter the API key (instead of a password). Or, you can provide the API key via the command line using the -pwd parameter:
 
 ```powershell
 # example using API key authentication
