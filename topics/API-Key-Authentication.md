@@ -6,7 +6,7 @@ Scripts don't support SSO authentication. Although MFA is supported with scripts
 
 By default, API Key management is not visible in the Cohesity UI. To make it visible temporarily (for you current web browser session):
 
-1. Log into the Cohesity UI (directly to the cluster, not via Helios)
+1. Log into the Cohesity UI (directly to the cluster, not via Helios) as an admin user
 2. In the address bar, enter the url: <https://mycluster/feature-flags>
 3. In the field provided, type: api
 4. Turn on the toggle for apiKeysEnabled
