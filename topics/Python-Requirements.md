@@ -1,6 +1,20 @@
-# Requirements for Running Python Scripts
+# Requirements for Running Cohesity Python Scripts
+
+## Network Accessibility to the Cohesity Cluster (or to Helios)
+
+For scripts that connect to a Cohesity cluster (or to helios.cohesity.com), the script must be able to:
+
+* Resolve the IP address used in the -v (--vip) pararamer
+* Reach the cluster via port 443/tcp (network routes and firewalls must not block this traffic)
+* Be allowed by Cohesity cluster firewall (see Settings -> Networking -> Firewall -> Management)
+
+The script may appear to "hang" if traffic is blocked (it will eventually time out and report an error). Depending on the operating system and version of python, error messages may vary, but errors will mention timeout, SSL, connection, retries. These errors almost never have anything to do with the script. Contact your network team to verify connectivity between the script host and the Cohesity cluster (or helios.cohesity.com), and Contact your Cohesity administrator to check the Cohesity firewall rules.
+
+## Python Version
 
 You can run my python scripts using any version of Python that is new enough to support TLSv1.2 encryption (roughly 2.7 or later). The only additional requirement that is used widely throughput my scripts is the requests module.
+
+## Requests Module
 
 The requests module is not a built-in module (it does not come with the default python installation). If you try to run one of my scripts and you see the below error, then the requests module is not installed and you need to install it:
 
