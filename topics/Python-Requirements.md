@@ -16,7 +16,7 @@ To check if the cluster is accessible, if the script host has a web browser, sim
 curl -k https://mycluster
 ```
 
-If the above requirements are met, curl should output HTML code (returned from the cluster). If curl produces an error, then the above requirements are not met.
+Curl should output HTML code (returned from the cluster). If curl produces an error, then the above requirements are not met.
 
 ## Python Version
 
