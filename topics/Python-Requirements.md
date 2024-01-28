@@ -8,7 +8,7 @@ For scripts that connect to a Cohesity cluster (or to helios.cohesity.com), the 
 * Reach the cluster via port 443/tcp (network routes and firewalls must not block this traffic)
 * Be allowed access by the Cohesity cluster firewall (see Settings -> Networking -> Firewall -> Management in the Cohesity UI)
 
-The script may appear to "hang" if traffic is blocked (it will eventually time out and report an error). Depending on the operating system and version of python, error messages may vary, but errors will mention timeout, SSL, connection, retries. These errors almost never have anything to do with the script, nor anything requiring Cohesity support. Contact your own network team to verify connectivity between the script host and the Cohesity cluster (or helios.cohesity.com), and Contact your Cohesity administrator to check the Cohesity firewall rules.
+The script may appear to "hang" if traffic is blocked (it will eventually time out and report an error). Depending on the operating system and python version, error messages may vary, but errors will mention timeout, SSL, connection, retries. These errors almost never have anything to do with the script, nor anything requiring Cohesity support. Contact your own network team to verify connectivity between the script host and the Cohesity cluster (or helios.cohesity.com), and Contact your Cohesity administrator to check the Cohesity firewall rules.
 
 To check if the cluster is accessible, if the script host has a web browser, simply point the web browser to <https://mycluster> to see if you can get to the Cohesity UI. If there is no web browser, you can use the curl command:
 
