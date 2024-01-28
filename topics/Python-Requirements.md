@@ -10,6 +10,14 @@ For scripts that connect to a Cohesity cluster (or to helios.cohesity.com), the 
 
 The script may appear to "hang" if traffic is blocked (it will eventually time out and report an error). Depending on the operating system and version of python, error messages may vary, but errors will mention timeout, SSL, connection, retries. These errors almost never have anything to do with the script, nor anything requiring Cohesity support. Contact your own network team to verify connectivity between the script host and the Cohesity cluster (or helios.cohesity.com), and Contact your Cohesity administrator to check the Cohesity firewall rules.
 
+To check if the cluster is accessible, if the script host has a web browser, simply point the web browser to https://mycluster to see if you can get to the Cohesity UI. If there is no web browser, you can use the curl command:
+
+```bash
+curl -k https://mycluster
+```
+
+If the above requirements are met, curl should output HTML code (returned from the cluster). If curl produces an error, then the above requirements are not met.
+
 ## Python Version
 
 You can run my python scripts using any version of Python that is new enough to support TLSv1.2 encryption (roughly 2.7 or later). The only additional requirement that is used widely throughput my scripts is the requests module.
