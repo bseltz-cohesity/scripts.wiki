@@ -30,7 +30,7 @@ The requests module is not a built-in module (it does not come with the default 
 No module named 'requests'
 ```
 
-## Installing the Requests Module
+To install the requests module, depending on your operating system and python version, you can try some of the commands listed below:
 
 ### Linux and MacOS
 
