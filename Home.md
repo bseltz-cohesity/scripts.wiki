@@ -1,5 +1,9 @@
 # Welcome to the BSeltz Wiki
 
+## Python Requirements
+
+To run my python scripts, you must install the "requests" module for python. Please read: <https://github.com/bseltz-cohesity/scripts/wiki/Python-Requirements>
+
 ## Authentication Methods
 
 Enabling multi-factor authentication (MFA) is strongly recommended. Here's a quick doc on how to use scripts when MFA is enabled: <https://github.com/bseltz-cohesity/scripts/wiki/MFA-vs-API-Keys>
