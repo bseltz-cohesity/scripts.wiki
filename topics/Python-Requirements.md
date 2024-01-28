@@ -52,7 +52,7 @@ Alternatively if you have the `easy_install` utility installed:
 sudo easy_install -U requests
 ```
 
-### Linux
+### Linux Package Managers
 
 Alternatively you can use your linux package manager:
 
