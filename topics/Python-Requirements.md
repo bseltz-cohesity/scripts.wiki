@@ -22,7 +22,7 @@ Curl should output HTML code (returned from the cluster). If curl produces an er
 
 ## Python Version
 
-You can run my python scripts using any version of Python that is new enough to support TLSv1.2 encryption (2.7 or later, plus some later versions of 2.6.x). The only additional requirement that is used widely throughput my scripts is the requests module.
+You can run my python scripts using any version of Python that is new enough to support TLSv1.2 encryption (2.7 or later, plus some later versions of 2.6.x). The only additional requirement that is widely used in my scripts is the python "requests" module.
 
 ## Requests Module
 
