@@ -35,6 +35,24 @@ Remember that you must log into the Cohesity cluster UI directly, not via Helios
 
 You will have one chance to copy or download the new API key (it will not be visible again once you navigate away from the page). Once you have created your API key, you can use the -useApiKey parameter of the script to make use of API key authentication. For example:
 
+## Using an API Key for Authentication
+
+When using an API key, there is no need to acquire an access token nor session ID. You simply add a header to your requests:
+
+```bash
+apiKey: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+```
+
+With this header set, you can make API calls without any further authentication. An example curl command:
+
+```bash
+curl -X GET "https://mycluster/irisservices/api/v1/public/cluster" \
+     -H "apiKey: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" \
+     -H "accept: application/json"
+```
+
+## Using an API Key in BSeltz Scripts
+
 ```powershell
 # example using API key authentication
 .\backupNow.ps1 -vip mycluster `
